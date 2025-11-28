@@ -80,11 +80,11 @@ const HeroSection = () => {
         {/* Carousel Indicators - Over Image */}
         {heroImages.length > 0 && (
           <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-20">
-            <div className="flex justify-center space-x-2 bg-black/40 backdrop-blur-md rounded-full px-3 py-2 shadow-lg">
+            <div className="flex justify-center space-x-1.5 bg-black/40 backdrop-blur-md rounded-full px-2 py-1.5 shadow-lg">
               {heroImages.map((_, index) => (
                 <button
                   key={index}
-                  className={`rounded-full transition-all duration-300 min-h-[22px] min-w-[22px] flex items-center justify-center touch-manipulation ${
+                  className={`rounded-full transition-all duration-300 min-h-[20px] min-w-[20px] flex items-center justify-center touch-manipulation ${
                     currentIndex === index ? 'bg-white/90 shadow-lg' : 'bg-white/50 hover:bg-white/70'
                   }`}
                   onClick={() => {
@@ -121,7 +121,7 @@ const HeroSection = () => {
               decoding="async"
             />
             <div className="bg-earth-green/10 backdrop-blur-md rounded-xl px-4 py-3 border border-earth-green/20 shadow-lg text-center">
-              <h1 className="text-sm font-bold text-foreground leading-tight">
+              <h1 className="text-base sm:text-lg font-bold text-foreground leading-tight">
                 India's Trusted Bulk A2 Cow Ghee Supplier
               </h1>
             </div>
@@ -129,7 +129,7 @@ const HeroSection = () => {
 
           {/* Key Value Proposition */}
           <div className="text-center space-y-3">
-            <p className="text-muted-foreground text-sm font-medium leading-relaxed">
+            <p className="text-muted-foreground text-sm sm:text-base font-medium leading-relaxed">
               Premium A2 Gir cow ghee for B2B buyers, wholesalers & exporters
             </p>
             
@@ -211,7 +211,7 @@ const HeroSection = () => {
               loading="eager"
               decoding="async"
             />
-            <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-white leading-tight">
+            <h1 className="text-xl sm:text-2xl md:text-2xl lg:text-4xl xl:text-4xl font-bold text-white leading-tight">
               India's Trusted Bulk A2 Cow Ghee Supplier
             </h1>
             </div>
@@ -219,7 +219,7 @@ const HeroSection = () => {
 
           {/* Key Value Proposition */}
           <div className="space-y-4 sm:space-y-6">
-            <p className="text-white/95 text-base sm:text-lg md:text-xl font-medium max-w-3xl mx-auto leading-relaxed">
+            <p className="text-white/95 text-base sm:text-lg md:text-xl lg:text-2xl font-medium max-w-3xl mx-auto leading-relaxed">
               Premium A2 Gir cow ghee for B2B buyers, wholesalers & exporters
             </p>
           
@@ -241,11 +241,11 @@ const HeroSection = () => {
       {/* Carousel Indicators - Better positioned for mobile */}
       {heroImages.length > 0 && (
         <div className="absolute bottom-20 sm:bottom-24 left-1/2 -translate-x-1/2 z-20">
-          <div className="flex justify-center space-x-2 bg-black/40 backdrop-blur-md rounded-full px-3 py-2 shadow-lg">
+          <div className="flex justify-center space-x-1.5 bg-black/40 backdrop-blur-md rounded-full px-2 py-1.5 shadow-lg">
             {heroImages.map((_, index) => (
               <button
                 key={index}
-                className={`rounded-full transition-all duration-300 min-h-[22px] min-w-[22px] flex items-center justify-center touch-manipulation ${
+                className={`rounded-full transition-all duration-300 min-h-[20px] min-w-[20px] flex items-center justify-center touch-manipulation ${
                   currentIndex === index ? 'bg-white/90 shadow-lg' : 'bg-white/50 hover:bg-white/70'
                 }`}
                 onClick={() => {
@@ -298,30 +298,30 @@ const HeroSection = () => {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="space-y-4 sm:space-y-6">
           <div className="text-center">
-            <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-foreground mb-2">
+            <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">
               Ready to Source Premium A2 Ghee?
             </h2>
-            <p className="text-sm sm:text-base text-muted-foreground">
+            <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed">
               Get instant pricing and samples within 24 hours
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center">
             <Button 
               size="lg" 
-              className="group bg-earth-green hover:bg-earth-green/90 text-white text-base sm:text-lg px-8 sm:px-10 py-4 sm:py-5 touch-manipulation min-h-[56px] shadow-elevated hover:shadow-trust transition-all duration-300 font-semibold w-full sm:w-auto"
+              className="group bg-earth-green hover:bg-earth-green/90 text-white text-base sm:text-lg lg:text-xl px-6 sm:px-8 lg:px-10 py-3.5 sm:py-4 lg:py-5 touch-manipulation min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] shadow-elevated hover:shadow-trust transition-all duration-300 font-semibold w-full sm:w-auto"
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
             >
               👉 Request Bulk Quote Today
-              <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+              <ArrowRight className="ml-2 h-5 w-5 sm:h-6 sm:w-6 group-hover:translate-x-1 transition-transform" />
             </Button>
             <Button 
               variant="outline"
               size="lg" 
-              className="group border-2 border-earth-green text-earth-green hover:bg-earth-green hover:text-white text-base sm:text-lg px-8 sm:px-10 py-4 sm:py-5 touch-manipulation min-h-[56px] shadow-soft hover:shadow-elevated transition-all duration-300 font-semibold w-full sm:w-auto"
+              className="group border-2 border-earth-green text-earth-green hover:bg-earth-green hover:text-white text-base sm:text-lg lg:text-xl px-6 sm:px-8 lg:px-10 py-3.5 sm:py-4 lg:py-5 touch-manipulation min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] shadow-soft hover:shadow-elevated transition-all duration-300 font-semibold w-full sm:w-auto"
               onClick={() => openWhatsAppForQuote()}
             >
               💬 Chat on WhatsApp
-              <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+              <ArrowRight className="ml-2 h-5 w-5 sm:h-6 sm:w-6 group-hover:translate-x-1 transition-transform" />
             </Button>
           </div>
         </div>
@@ -331,15 +331,15 @@ const HeroSection = () => {
     {/* SEO Content Section */}
     <section className="py-12 sm:py-16 bg-background">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h1 className="text-xl sm:text-2xl md:text-3xl font-bold text-foreground mb-4 sm:mb-6">
+        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4 sm:mb-6 lg:mb-8">
           Your Reliable Bulk A2 Ghee Supply Partner
         </h1>
         
-        <p className="text-lg sm:text-xl font-semibold text-muted-foreground mb-6 sm:mb-8">
+        <p className="text-lg sm:text-xl md:text-2xl font-semibold text-muted-foreground mb-6 sm:mb-8 lg:mb-10 leading-relaxed">
           Powering India's Top Food & Wellness Brands with Consistent A2 Gir Ghee.
         </p>
         
-        <div className="text-base sm:text-lg text-muted-foreground mb-6 sm:mb-8 max-w-3xl mx-auto">
+        <div className="text-base sm:text-lg md:text-xl text-muted-foreground mb-6 sm:mb-8 lg:mb-10 max-w-3xl mx-auto leading-relaxed">
           <p className="mb-4 sm:mb-6">
             When your business requires a dependable, large-scale supply of pure A2 cow ghee, Girej delivers. 
             We've built a robust B2B supply chain to ensure seamless and on-time delivery for high-volume orders.
@@ -349,24 +349,24 @@ const HeroSection = () => {
           
           <ul className="grid grid-cols-1 gap-3 sm:gap-4 text-left max-w-2xl mx-auto">
             <li className="flex items-center space-x-3">
-              <Factory className="w-4 h-4 sm:w-5 sm:h-5 text-earth-green flex-shrink-0" />
-              <span className="text-sm sm:text-base">Food & Beverage Manufacturers</span>
+              <Factory className="w-5 h-5 sm:w-6 sm:h-6 text-earth-green flex-shrink-0" />
+              <span className="text-base sm:text-lg md:text-xl">Food & Beverage Manufacturers</span>
             </li>
             <li className="flex items-center space-x-3">
-              <Store className="w-4 h-4 sm:w-5 sm:h-5 text-earth-green flex-shrink-0" />
-              <span className="text-sm sm:text-base">Private Label & Retail Brands</span>
+              <Store className="w-5 h-5 sm:w-6 sm:h-6 text-earth-green flex-shrink-0" />
+              <span className="text-base sm:text-lg md:text-xl">Private Label & Retail Brands</span>
             </li>
             <li className="flex items-center space-x-3">
-              <Heart className="w-4 h-4 sm:w-5 sm:h-5 text-earth-green flex-shrink-0" />
-              <span className="text-sm sm:text-base">Ayurvedic Product Companies</span>
+              <Heart className="w-5 h-5 sm:w-6 sm:h-6 text-earth-green flex-shrink-0" />
+              <span className="text-base sm:text-lg md:text-xl">Ayurvedic Product Companies</span>
             </li>
             <li className="flex items-center space-x-3">
-              <ChefHat className="w-4 h-4 sm:w-5 sm:h-5 text-earth-green flex-shrink-0" />
-              <span className="text-sm sm:text-base">Bakeries & Confectionery Businesses</span>
+              <ChefHat className="w-5 h-5 sm:w-6 sm:h-6 text-earth-green flex-shrink-0" />
+              <span className="text-base sm:text-lg md:text-xl">Bakeries & Confectionery Businesses</span>
             </li>
             <li className="flex items-center space-x-3">
-              <Globe className="w-4 h-4 sm:w-5 sm:h-5 text-earth-green flex-shrink-0" />
-              <span className="text-sm sm:text-base">Global Exporters & Importers</span>
+              <Globe className="w-5 h-5 sm:w-6 sm:h-6 text-earth-green flex-shrink-0" />
+              <span className="text-base sm:text-lg md:text-xl">Global Exporters & Importers</span>
             </li>
           </ul>
         </div>

@@ -24,13 +24,13 @@ const AboutSection = () => {
           <Badge variant="secondary" className="mb-2">
             About Girej
           </Badge>
-          <h2 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-foreground mb-2 sm:mb-4">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-3 sm:mb-4 lg:mb-6">
             About Girej – <span className="text-earth-green">A2 Cow Ghee Manufacturer & Social Enterprise</span>
           </h2>
-          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto mb-3 sm:mb-4 lg:mb-6">
+          <p className="text-base sm:text-lg md:text-xl lg:text-xl text-muted-foreground max-w-3xl mx-auto mb-4 sm:mb-5 lg:mb-6 leading-relaxed">
             Girej is a premium A2 cow ghee manufacturer in India, proudly built by Krishi Naturals (est. 2013).
           </p>
-          <p className="text-sm sm:text-base lg:text-lg text-foreground max-w-3xl mx-auto">
+          <p className="text-sm sm:text-base md:text-lg lg:text-lg text-foreground max-w-3xl mx-auto leading-relaxed">
             <strong>Our mission is simple yet powerful:</strong><br className="hidden sm:block" />
             To make indigenous cow rearing a sustainable livelihood for small & marginal farmers, while delivering world-class A2 Gir cow ghee to B2B buyers, wholesalers, food manufacturers, retailers, Ayurvedic brands, and exporters.
           </p>
@@ -85,10 +85,10 @@ const AboutSection = () => {
 
         {/* CTA */}
         <div className="text-center">
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 max-w-2xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 max-w-2xl mx-auto">
             <Button 
               size="lg" 
-              className="bg-earth-green hover:bg-earth-green/90 text-white font-semibold py-3 px-4 sm:py-4 sm:px-6 lg:py-5 lg:px-8 text-sm sm:text-base lg:text-lg min-h-[48px] sm:min-h-[56px] touch-manipulation shadow-elevated hover:shadow-trust transition-all duration-300 mobile-full-width"
+              className="bg-earth-green hover:bg-earth-green/90 text-white font-semibold py-3.5 px-6 sm:py-4 sm:px-8 lg:py-5 lg:px-10 text-base sm:text-lg lg:text-xl min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] touch-manipulation shadow-elevated hover:shadow-trust transition-all duration-300 mobile-full-width"
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
             >
               Partner with Us
@@ -96,7 +96,7 @@ const AboutSection = () => {
             <Button 
               variant="outline"
               size="lg" 
-              className="border-earth-green text-earth-green hover:bg-earth-green hover:text-white font-semibold py-3 px-4 sm:py-4 sm:px-6 lg:py-5 lg:px-8 text-sm sm:text-base lg:text-lg min-h-[48px] sm:min-h-[56px] touch-manipulation border-2 shadow-soft hover:shadow-elevated transition-all duration-300 mobile-full-width"
+              className="border-earth-green text-earth-green hover:bg-earth-green hover:text-white font-semibold py-3.5 px-6 sm:py-4 sm:px-8 lg:py-5 lg:px-10 text-base sm:text-lg lg:text-xl min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] touch-manipulation border-2 shadow-soft hover:shadow-elevated transition-all duration-300 mobile-full-width"
               onClick={() => openWhatsAppForQuote()}
             >
               💬 Chat Now

@@ -17,7 +17,7 @@ const MediaSection = () => {
       title: "TISS grad's start-up to help preserve native cow breeds",
       subtitle: "Times Group",
       image: "/lovable-uploads/5b8140f7-2bb5-40d0-85e6-d8d55960abd4.png",
-      url: "#"
+      url: null as string | null // Article link not available
     },
     {
       id: 2,
@@ -78,10 +78,10 @@ const MediaSection = () => {
           <Badge variant="secondary" className="mb-2">
             In Media
           </Badge>
-          <h2 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-foreground mb-2 sm:mb-4">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-3 sm:mb-4 lg:mb-6">
             GIREJ <span className="text-earth-green">In The Spotlight</span>
           </h2>
-          <p className="text-sm sm:text-base lg:text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
             Our journey and impact have been recognized by leading media outlets and industry experts such as Guardian UK, Be Movement Singapore, Businessline, Business Standard, Times of India, Your Story etc.
           </p>
         </div>
@@ -131,7 +131,7 @@ const MediaSection = () => {
                   <h4 className="text-base sm:text-lg lg:text-xl xl:text-2xl font-bold mb-3 sm:mb-4 lg:mb-6 leading-tight">
                     {articles[currentSlide].title}
                   </h4>
-                  {articles[currentSlide].url !== "#" && (
+                  {articles[currentSlide].url && (
                     <a
                       href={articles[currentSlide].url}
                       target="_blank"
@@ -146,19 +146,19 @@ const MediaSection = () => {
 
               {/* Slide indicators - positioned above content with better touch targets */}
               <div className="absolute bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 z-30">
-                <div className="flex gap-1 bg-black/30 backdrop-blur-sm rounded-full px-3 py-2">
+                <div className="flex gap-2 sm:gap-2.5 bg-black/30 backdrop-blur-sm rounded-full px-3 py-2.5">
                   {articles.map((_, index) => (
                     <button
                       key={index}
                       onClick={() => goToSlide(index)}
-                      className={`rounded-full transition-all duration-300 min-h-[44px] min-w-[44px] flex items-center justify-center touch-manipulation ${
+                      className={`rounded-full transition-all duration-300 min-h-[32px] min-w-[32px] sm:min-h-[36px] sm:min-w-[36px] flex items-center justify-center touch-manipulation ${
                         index === currentSlide ? 'bg-white/90' : 'bg-white/40 hover:bg-white/60'
                       }`}
                       aria-label={`Go to slide ${index + 1} of ${articles.length}`}
                       aria-current={index === currentSlide ? 'true' : 'false'}
                     >
                       <div className={`rounded-full transition-all duration-300 ${
-                        index === currentSlide ? 'w-3 h-3 bg-white' : 'w-2 h-2 bg-white/80'
+                        index === currentSlide ? 'w-2.5 h-2.5 sm:w-3 sm:h-3 bg-white' : 'w-2 h-2 sm:w-2.5 sm:h-2.5 bg-white/80'
                       }`} />
                     </button>
                   ))}
@@ -173,7 +173,7 @@ const MediaSection = () => {
           <Button 
             variant="outline"
             size="lg" 
-            className="border-earth-green text-earth-green hover:bg-earth-green hover:text-white font-semibold py-3 px-4 sm:py-4 sm:px-6 lg:py-5 lg:px-8 text-sm sm:text-base lg:text-lg min-h-[48px] sm:min-h-[56px] touch-manipulation border-2 shadow-soft hover:shadow-elevated transition-all duration-300 mobile-full-width sm:w-auto"
+            className="border-earth-green text-earth-green hover:bg-earth-green hover:text-white font-semibold py-3.5 px-6 sm:py-4 sm:px-8 lg:py-5 lg:px-10 text-base sm:text-lg lg:text-xl min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] touch-manipulation border-2 shadow-soft hover:shadow-elevated transition-all duration-300 mobile-full-width sm:w-auto"
           >
             🥛 Become a Bulk Buyer Today
           </Button>

@@ -113,10 +113,10 @@ const ContactSection = () => {
           <Badge variant="secondary" className="mb-2">
             Get In Touch
           </Badge>
-          <h2 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-foreground mb-2 sm:mb-4">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-3 sm:mb-4 lg:mb-6">
             Start Your <span className="text-earth-green">Partnership Journey</span>
           </h2>
-          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
             Ready to source premium A2 ghee for your business? Get a custom quote today.
           </p>
         </div>
@@ -130,7 +130,7 @@ const ContactSection = () => {
             {submitStatus === 'success' && (
               <div 
                 data-success-message
-                className="mb-6 p-4 bg-green-50 border border-green-200 rounded-lg flex items-center space-x-3 animate-bounce-in"
+                className="mb-6 p-4 bg-green-50 border border-green-200 rounded-lg flex items-center space-x-3 animate-fade-in"
               >
                 <CheckCircle className="h-5 w-5 text-green-600 flex-shrink-0" />
                 <div>
@@ -142,7 +142,7 @@ const ContactSection = () => {
             )}
             
             {submitStatus === 'error' && (
-              <div className="mb-6 p-4 bg-red-50 border border-red-200 rounded-lg flex items-center space-x-3 animate-bounce-in">
+              <div className="mb-6 p-4 bg-red-50 border border-red-200 rounded-lg flex items-center space-x-3 animate-fade-in">
                 <AlertCircle className="h-5 w-5 text-red-600 flex-shrink-0" />
                 <div>
                   <p className="text-red-800 font-medium">Something went wrong</p>
@@ -254,13 +254,13 @@ const ContactSection = () => {
                 />
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                 <Button 
                   type="submit"
                   variant="hero" 
                   size="lg" 
                   disabled={isSubmitting}
-                  className="w-full min-h-[56px] text-lg font-semibold touch-manipulation shadow-elevated hover:shadow-trust transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="w-full min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] text-base sm:text-lg lg:text-xl font-semibold py-3.5 px-6 sm:py-4 sm:px-8 lg:py-5 lg:px-10 touch-manipulation shadow-elevated hover:shadow-trust transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {isSubmitting ? 'Submitting...' : 'Submit Quote Request'}
                 </Button>
@@ -274,7 +274,7 @@ const ContactSection = () => {
                       hasFormData: Object.values(formData).some(val => val.trim() !== '')
                     });
                   }}
-                  className="w-full min-h-[56px] text-lg font-semibold touch-manipulation border-2 border-earth-green text-earth-green hover:bg-earth-green hover:text-white transition-all duration-300"
+                  className="w-full min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] text-base sm:text-lg lg:text-xl font-semibold py-3.5 px-6 sm:py-4 sm:px-8 lg:py-5 lg:px-10 touch-manipulation border-2 border-earth-green text-earth-green hover:bg-earth-green hover:text-white transition-all duration-300"
                 >
                   💬 Chat on WhatsApp
                 </Button>

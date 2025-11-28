@@ -37,6 +37,14 @@ const SupplyChainSection = () => {
     }
   ];
 
+  const colorClasses = {
+    'earth-green': 'bg-earth-green/10 text-earth-green',
+    'trust-blue': 'bg-trust-blue/10 text-trust-blue',
+    'golden-accent': 'bg-golden-accent/10 text-golden-accent',
+    'girej-red': 'bg-girej-red/10 text-girej-red',
+    'farmer-brown': 'bg-farmer-brown/10 text-farmer-brown'
+  };
+
   return (
     <section id="supply-chain" className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-background to-earth-green/5 mobile-tight-spacing">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -44,10 +52,10 @@ const SupplyChainSection = () => {
           <Badge variant="secondary" className="mb-3 sm:mb-4">
             Supply Chain
           </Badge>
-          <h2 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-foreground mb-4 sm:mb-6">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-3 sm:mb-4 lg:mb-6">
             A2 Ghee Supply Chain - <span className="text-earth-green">Farm to Packaging Transparency</span>
           </h2>
-          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
             Our farm-to-packaging model guarantees purity, traceability & efficiency throughout the entire process.
           </p>
         </div>
@@ -59,8 +67,8 @@ const SupplyChainSection = () => {
             return (
               <div key={index} className="relative">
                 <Card className="p-4 sm:p-6 text-center hover:shadow-soft transition-all duration-300 h-full mobile-card-spacing">
-                  <div className={`w-12 h-12 sm:w-16 sm:h-16 mx-auto mb-3 sm:mb-4 bg-${step.color}/10 rounded-full flex items-center justify-center`}>
-                    <IconComponent className={`h-6 w-6 sm:h-8 sm:w-8 text-${step.color}`} />
+                  <div className={`w-12 h-12 sm:w-16 sm:h-16 mx-auto mb-3 sm:mb-4 ${colorClasses[step.color as keyof typeof colorClasses]} rounded-full flex items-center justify-center`}>
+                    <IconComponent className={`h-6 w-6 sm:h-8 sm:w-8 ${colorClasses[step.color as keyof typeof colorClasses]}`} />
                   </div>
                   <h3 className="text-base sm:text-lg font-semibold text-foreground mb-2">{step.title}</h3>
                   <p className="text-xs sm:text-sm text-muted-foreground">{step.description}</p>
@@ -125,7 +133,7 @@ const SupplyChainSection = () => {
         <div className="text-center">
           <Button 
             size="lg" 
-            className="bg-earth-green hover:bg-earth-green/90 text-white font-semibold py-3 px-4 sm:py-4 sm:px-6 lg:px-8 text-sm sm:text-base lg:text-lg min-h-[48px] sm:min-h-[56px] touch-manipulation shadow-elevated hover:shadow-trust transition-all duration-300 mobile-full-width sm:w-auto"
+            className="bg-earth-green hover:bg-earth-green/90 text-white font-semibold py-3.5 px-6 sm:py-4 sm:px-8 lg:py-5 lg:px-10 text-base sm:text-lg lg:text-xl min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] touch-manipulation shadow-elevated hover:shadow-trust transition-all duration-300 mobile-full-width sm:w-auto"
           >
             👉 Download Supply Chain Transparency Report
           </Button>

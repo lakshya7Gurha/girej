@@ -2,10 +2,12 @@ import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
 import ProductsSection from "@/components/ProductsSection";
+import SupplyChainSection from "@/components/SupplyChainSection";
 import BSupplySection from "@/components/BSupplySection";
 import ImpactSection from "@/components/ImpactSection";
 import SupportedBySection from "@/components/SupportedBySection";
 import MediaSection from "@/components/MediaSection";
+import FAQSection from "@/components/FAQSection";
 import ContactSection from "@/components/ContactSection";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import ScrollToTop from "@/components/ScrollToTop";
@@ -26,9 +28,11 @@ const Index = () => {
         <HeroSection />
         <AboutSection />
         <ProductsSection />
+        <SupplyChainSection />
         <BSupplySection />
         <ImpactSection />
         <MediaSection />
+        <FAQSection />
         <ContactSection />
         <SupportedBySection />
       </main>
@@ -52,6 +56,7 @@ const Index = () => {
                 <div><a href="#about" className="hover:text-golden-accent transition-colors min-h-[44px] flex items-center">About Us</a></div>
                 <div><a href="#impact" className="hover:text-golden-accent transition-colors min-h-[44px] flex items-center">Our Impact</a></div>
                 <div><a href="#products" className="hover:text-golden-accent transition-colors min-h-[44px] flex items-center">Products</a></div>
+                <div><a href="#faq" className="hover:text-golden-accent transition-colors min-h-[44px] flex items-center">FAQ</a></div>
                 <div><a href="#contact" className="hover:text-golden-accent transition-colors min-h-[44px] flex items-center">Contact</a></div>
               </div>
             </div>

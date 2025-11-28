@@ -73,10 +73,10 @@ const ImpactSection = () => {
           <Badge variant="secondary" className="mb-2">
             Social & Ecological Impact
           </Badge>
-          <h2 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-foreground mb-2 sm:mb-4">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-3 sm:mb-4 lg:mb-6">
             Empowering Farmers & <span className="text-earth-green">Preserving Gir Cow Breed</span>
           </h2>
-          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
             Every litre of Girej A2 ghee creates shared value across our entire ecosystem.
           </p>
         </div>
@@ -115,18 +115,18 @@ const ImpactSection = () => {
             </Card>
           </div>
           
-          <div className="flex justify-center mt-4 gap-2">
+          <div className="flex justify-center mt-4 gap-2.5">
             {farmerImages.map((_, index) => (
               <button
                 key={index}
                 onClick={() => setCurrentImageIndex(index)}
-                className={`w-3 h-3 rounded-full transition-all duration-300 min-h-[32px] min-w-[32px] flex items-center justify-center touch-manipulation ${
+                className={`rounded-full transition-all duration-300 min-h-[32px] min-w-[32px] sm:min-h-[36px] sm:min-w-[36px] flex items-center justify-center touch-manipulation ${
                   index === currentImageIndex ? 'bg-earth-green' : 'bg-earth-green/30 hover:bg-earth-green/50'
                 }`}
                 aria-label={`View farmer image ${index + 1}`}
               >
-                <span className={`w-3 h-3 rounded-full ${
-                  index === currentImageIndex ? 'bg-earth-green' : 'bg-earth-green/30'
+                <span className={`rounded-full transition-all duration-300 ${
+                  index === currentImageIndex ? 'w-2.5 h-2.5 sm:w-3 sm:h-3 bg-white' : 'w-2 h-2 sm:w-2.5 sm:h-2.5 bg-white/80'
                 }`}></span>
               </button>
             ))}
@@ -187,7 +187,7 @@ const ImpactSection = () => {
           </p>
           <Button 
             size="lg" 
-            className="bg-white text-earth-green hover:bg-white/90 font-semibold py-4 px-6 lg:py-5 lg:px-8 text-base lg:text-lg min-h-[56px] touch-manipulation shadow-elevated transition-all duration-300"
+            className="bg-white text-earth-green hover:bg-white/90 font-semibold py-3.5 px-6 sm:py-4 sm:px-8 lg:py-5 lg:px-10 text-base sm:text-lg lg:text-xl min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] touch-manipulation shadow-elevated transition-all duration-300"
           >
             👉 Become a Bulk Buyer Today
           </Button>

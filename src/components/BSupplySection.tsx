@@ -12,10 +12,10 @@ const BSupplySection = () => {
           <Badge variant="secondary" className="mb-2">
             B2B Supply
           </Badge>
-          <h2 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-foreground mb-2 sm:mb-4">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-3 sm:mb-4 lg:mb-6">
             <span className="text-earth-green">Bulk A2 Ghee Supplier India</span>
           </h2>
-          <p className="text-sm sm:text-base lg:text-lg text-muted-foreground max-w-4xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl lg:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
             Girej is a trusted bulk A2 ghee supplier in India, backed by 5,000+ Gir cow farmers to ensure authentic quality and reliable quantity.
           </p>
         </div>
@@ -117,31 +117,31 @@ const BSupplySection = () => {
 
         {/* CTA */}
         <div className="text-center">
-          <div className="bg-gradient-to-r from-earth-green/10 to-trust-blue/10 rounded-2xl p-6 mb-6">
-            <h4 className="text-lg font-semibold text-foreground mb-2">🚀 Limited Time Offer</h4>
-            <p className="text-sm text-muted-foreground mb-4">
-              Get 5% discount on orders above 500kg this month
+          <div className="bg-gradient-to-r from-earth-green/10 to-trust-blue/10 rounded-2xl p-6 sm:p-8 mb-6 sm:mb-8">
+            <h4 className="text-lg sm:text-xl lg:text-2xl font-semibold text-foreground mb-3 sm:mb-4">🚀 Special Offer</h4>
+            <p className="text-sm sm:text-base text-muted-foreground mb-4 sm:mb-6 leading-relaxed">
+              Get competitive pricing on orders above 500kg
             </p>
-            <div className="flex justify-center items-center space-x-4 text-sm">
+            <div className="flex justify-center items-center space-x-4 sm:space-x-6 text-sm sm:text-base">
               <div className="text-center">
-                <div className="text-2xl font-bold text-earth-green">24</div>
-                <div className="text-muted-foreground">Hours</div>
+                <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-earth-green">500kg</div>
+                <div className="text-muted-foreground text-xs sm:text-sm">Min Order</div>
               </div>
               <div className="text-center">
-                <div className="text-2xl font-bold text-earth-green">500kg</div>
-                <div className="text-muted-foreground">Min Order</div>
+                <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-earth-green">Volume</div>
+                <div className="text-muted-foreground text-xs sm:text-sm">Discounts</div>
               </div>
               <div className="text-center">
-                <div className="text-2xl font-bold text-earth-green">5%</div>
-                <div className="text-muted-foreground">Discount</div>
+                <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-earth-green">24hr</div>
+                <div className="text-muted-foreground text-xs sm:text-sm">Response</div>
               </div>
             </div>
           </div>
           
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-6 max-w-2xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 max-w-2xl mx-auto">
             <Button 
               size="lg" 
-              className="bg-earth-green hover:bg-earth-green/90 text-white font-semibold py-4 px-6 lg:py-5 lg:px-8 text-base lg:text-lg min-h-[56px] touch-manipulation shadow-elevated hover:shadow-trust transition-all duration-300"
+              className="bg-earth-green hover:bg-earth-green/90 text-white font-semibold py-3.5 px-6 sm:py-4 sm:px-8 lg:py-5 lg:px-10 text-base sm:text-lg lg:text-xl min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] touch-manipulation shadow-elevated hover:shadow-trust transition-all duration-300"
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
             >
               👉 Request 15kg Tin Price
@@ -149,7 +149,7 @@ const BSupplySection = () => {
             <Button 
               variant="outline" 
               size="lg" 
-              className="border-earth-green text-earth-green hover:bg-earth-green hover:text-white font-semibold py-4 px-6 lg:py-5 lg:px-8 text-base lg:text-lg min-h-[56px] touch-manipulation border-2 shadow-soft hover:shadow-elevated transition-all duration-300"
+              className="border-earth-green text-earth-green hover:bg-earth-green hover:text-white font-semibold py-3.5 px-6 sm:py-4 sm:px-8 lg:py-5 lg:px-10 text-base sm:text-lg lg:text-xl min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] touch-manipulation border-2 shadow-soft hover:shadow-elevated transition-all duration-300"
               onClick={() => openWhatsAppForPrivateLabel()}
             >
               💬 Chat About Private Label

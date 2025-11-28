@@ -30,6 +30,7 @@ const Navigation = () => {
     { name: "Bulk Supply", href: "#partnership" },
     { name: "Impact", href: "#impact" },
     { name: "In Media", href: "#media" },
+    { name: "FAQ", href: "#faq" },
     { name: "Contact Us", href: "#contact" }
   ];
 
@@ -74,7 +75,7 @@ const Navigation = () => {
             <Button 
               variant="hero" 
               size="sm"
-              className="min-h-[44px] px-4 xl:px-6 text-sm xl:text-base font-medium shadow-soft hover:shadow-elevated transition-all duration-300"
+              className="min-h-[48px] sm:min-h-[52px] px-5 xl:px-6 text-sm xl:text-base font-semibold shadow-soft hover:shadow-elevated transition-all duration-300"
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               aria-label="Get a quote for A2 cow ghee"
             >
@@ -114,7 +115,7 @@ const Navigation = () => {
                 <Button 
                   variant="hero" 
                   size="lg" 
-                  className="w-full min-h-[48px] text-base font-semibold touch-manipulation shadow-soft"
+                  className="w-full min-h-[52px] text-base sm:text-lg font-semibold py-3.5 px-6 touch-manipulation shadow-soft"
                   onClick={() => {
                     setIsOpen(false);
                     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
