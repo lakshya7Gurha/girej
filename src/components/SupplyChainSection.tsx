@@ -1,6 +1,5 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import { Truck, Zap, Thermometer, FlaskConical, Package } from "lucide-react";
 
 const SupplyChainSection = () => {
@@ -84,59 +83,6 @@ const SupplyChainSection = () => {
               </div>
             );
           })}
-        </div>
-
-        {/* Key Features */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 mb-8 sm:mb-12 lg:mb-16">
-          <Card className="p-4 sm:p-6 lg:p-8 text-center mobile-card-spacing">
-            <h3 className="text-lg sm:text-xl font-semibold text-earth-green mb-3 sm:mb-4">Solar Technology</h3>
-            <p className="text-sm sm:text-base text-muted-foreground">
-              Eco-friendly processing with renewable energy adoption, reducing carbon footprint while maintaining quality.
-            </p>
-          </Card>
-          
-          <Card className="p-4 sm:p-6 lg:p-8 text-center mobile-card-spacing">
-            <h3 className="text-lg sm:text-xl font-semibold text-trust-blue mb-3 sm:mb-4">Quality Assurance</h3>
-            <p className="text-sm sm:text-base text-muted-foreground">
-              Daily lab testing for A2 beta-casein protein with batch-wise certification and complete traceability.
-            </p>
-          </Card>
-          
-          <Card className="p-4 sm:p-6 lg:p-8 text-center mobile-card-spacing">
-            <h3 className="text-lg sm:text-xl font-semibold text-girej-red mb-3 sm:mb-4">Export Standards</h3>
-            <p className="text-sm sm:text-base text-muted-foreground">
-              International packaging standards with complete documentation for global B2B supply chain requirements.
-            </p>
-          </Card>
-        </div>
-
-        {/* Facility Stats */}
-        <div className="bg-earth-green/5 rounded-2xl p-4 sm:p-6 lg:p-8 text-center mb-6 sm:mb-8">
-          <h3 className="text-lg sm:text-xl font-semibold text-earth-green mb-4 sm:mb-6">Processing Capacity</h3>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
-            <div>
-              <div className="text-2xl sm:text-3xl font-bold text-foreground">5,000+</div>
-              <div className="text-sm sm:text-base text-muted-foreground">Litres Daily Capacity</div>
-            </div>
-            <div>
-              <div className="text-2xl sm:text-3xl font-bold text-foreground">Vadodara</div>
-              <div className="text-sm sm:text-base text-muted-foreground">Gujarat Plant Location</div>
-            </div>
-            <div>
-              <div className="text-2xl sm:text-3xl font-bold text-foreground">24/7</div>
-              <div className="text-sm sm:text-base text-muted-foreground">Quality Monitoring</div>
-            </div>
-          </div>
-        </div>
-
-        {/* CTA */}
-        <div className="text-center">
-          <Button 
-            size="lg" 
-            className="bg-earth-green hover:bg-earth-green/90 text-white font-semibold py-3.5 px-6 sm:py-4 sm:px-8 lg:py-5 lg:px-10 text-base sm:text-lg lg:text-xl min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] touch-manipulation shadow-elevated hover:shadow-trust transition-all duration-300 mobile-full-width sm:w-auto"
-          >
-            👉 Download Supply Chain Transparency Report
-          </Button>
         </div>
       </div>
     </section>
