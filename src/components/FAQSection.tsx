@@ -4,12 +4,14 @@ import { Button } from "@/components/ui/button";
 import { HelpCircle, CheckCircle2 } from "lucide-react";
 import { useIntersectionObserver } from "@/hooks/use-intersection-observer";
 import { openWhatsAppForQuote } from "@/services/whatsappService";
+import { useNavigate } from "react-router-dom";
 
 const FAQSection = () => {
   const { ref: sectionRef, isIntersecting } = useIntersectionObserver({
     threshold: 0.1,
     rootMargin: '-50px',
   });
+  const navigate = useNavigate();
 
   const faqs = [
     {
@@ -116,7 +118,7 @@ const FAQSection = () => {
             <Button 
               size="lg" 
               className="bg-earth-green hover:bg-earth-green/90 text-white font-semibold py-3.5 px-6 sm:py-4 sm:px-8 lg:py-5 lg:px-10 text-base sm:text-lg lg:text-xl min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] touch-manipulation shadow-elevated hover:shadow-trust transition-all duration-300 w-full sm:w-auto"
-              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              onClick={() => navigate('/contact')}
             >
               Get in Touch
             </Button>

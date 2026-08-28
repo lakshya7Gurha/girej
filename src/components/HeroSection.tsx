@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import Autoplay from "embla-carousel-autoplay";
 import { useSwipeGesture } from "@/hooks/use-swipe-gesture";
 import { openWhatsAppForQuote } from "@/services/whatsappService";
+import { useNavigate } from "react-router-dom";
 
 const heroImages = [
   {
@@ -25,6 +26,7 @@ const heroImages = [
 const HeroSection = () => {
   const [api, setApi] = useState<any>();
   const [currentIndex, setCurrentIndex] = useState(0);
+  const navigate = useNavigate();
 
   const { ref: carouselRef } = useSwipeGesture({
     onSwipeLeft: () => api?.scrollNext(),
@@ -151,7 +153,7 @@ const HeroSection = () => {
           <div className="flex justify-center mt-4">
             <button 
               className="w-4 h-6 border border-earth-green/60 rounded-full flex justify-center cursor-pointer hover:border-earth-green/80 transition-all duration-300 focus:outline-none focus:ring-1 focus:ring-earth-green/50 min-h-[24px] min-w-[24px] touch-manipulation animate-bounce"
-              onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
+              onClick={() => window.scrollBy({ top: window.innerHeight, behavior: 'smooth' })}
               aria-label="Scroll to next section"
             >
               <div className="w-0.5 h-1.5 bg-earth-green/70 rounded-full mt-1.5"></div>
@@ -231,7 +233,7 @@ const HeroSection = () => {
       <div className="absolute bottom-8 sm:bottom-10 left-1/2 -translate-x-1/2 text-white animate-bounce z-20">
         <button 
           className="w-5 h-8 border border-white/60 rounded-full flex justify-center cursor-pointer hover:border-white/80 transition-all duration-300 focus:outline-none focus:ring-1 focus:ring-white/50 min-h-[32px] min-w-[32px] touch-manipulation"
-          onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
+          onClick={() => window.scrollBy({ top: window.innerHeight, behavior: 'smooth' })}
           aria-label="Scroll to next section"
         >
           <div className="w-1 h-2 bg-white/70 rounded-full mt-2"></div>
@@ -309,7 +311,7 @@ const HeroSection = () => {
             <Button 
               size="lg" 
               className="group bg-earth-green hover:bg-earth-green/90 text-white text-base sm:text-lg lg:text-xl px-6 sm:px-8 lg:px-10 py-3.5 sm:py-4 lg:py-5 touch-manipulation min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] shadow-elevated hover:shadow-trust transition-all duration-300 font-semibold w-full sm:w-auto"
-              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              onClick={() => navigate('/contact')}
             >
               👉 Request Bulk Quote Today
               <ArrowRight className="ml-2 h-5 w-5 sm:h-6 sm:w-6 group-hover:translate-x-1 transition-transform" />

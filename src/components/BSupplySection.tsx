@@ -3,8 +3,10 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Factory, Package, Heart, Globe, Scale, Package2, TrendingUp, IndianRupee } from "lucide-react";
 import { openWhatsAppForPrivateLabel } from "@/services/whatsappService";
+import { useNavigate } from "react-router-dom";
 
 const BSupplySection = () => {
+  const navigate = useNavigate();
   return (
     <section id="partnership" className="py-6 sm:py-8 lg:py-12 bg-background scroll-mt-20 md:scroll-mt-24 mobile-tight-spacing">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -142,7 +144,7 @@ const BSupplySection = () => {
             <Button 
               size="lg" 
               className="bg-earth-green hover:bg-earth-green/90 text-white font-semibold py-3.5 px-6 sm:py-4 sm:px-8 lg:py-5 lg:px-10 text-base sm:text-lg lg:text-xl min-h-[52px] sm:min-h-[56px] lg:min-h-[60px] touch-manipulation shadow-elevated hover:shadow-trust transition-all duration-300"
-              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              onClick={() => navigate('/contact')}
             >
               👉 Request 15kg Tin Price
             </Button>

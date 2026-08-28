@@ -1,79 +1,101 @@
-import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/HeroSection";
-import AboutSection from "@/components/AboutSection";
-import ProductsSection from "@/components/ProductsSection";
-import SupplyChainSection from "@/components/SupplyChainSection";
-import BSupplySection from "@/components/BSupplySection";
-import ImpactSection from "@/components/ImpactSection";
-import SupportedBySection from "@/components/SupportedBySection";
-import MediaSection from "@/components/MediaSection";
-import FAQSection from "@/components/FAQSection";
-import ContactSection from "@/components/ContactSection";
-import WhatsAppButton from "@/components/WhatsAppButton";
-import ScrollToTop from "@/components/ScrollToTop";
+import { Link } from "react-router-dom";
+import { ArrowRight, Users, Leaf, Newspaper, PhoneCall, HelpCircle, Truck } from "lucide-react";
+
+const teasers = [
+  {
+    icon: Users,
+    title: "About Us",
+    description: "India's first A2 dairy social enterprise — our story, mission, and the farmers we empower.",
+    to: "/about",
+    color: "bg-earth-green/10 text-earth-green border-earth-green/20",
+    iconColor: "text-earth-green",
+  },
+  {
+    icon: Leaf,
+    title: "Our Products",
+    description: "FSSAI-certified A2 Gir cow ghee in bulk. See our range, certifications, and supply chain.",
+    to: "/products",
+    color: "bg-trust-blue/10 text-trust-blue border-trust-blue/20",
+    iconColor: "text-trust-blue",
+  },
+  {
+    icon: Truck,
+    title: "Bulk Supply",
+    description: "Flexible packaging, MOQs, private label options — built for B2B buyers and exporters.",
+    to: "/bulk-supply",
+    color: "bg-golden-accent/10 text-farmer-brown border-golden-accent/20",
+    iconColor: "text-farmer-brown",
+  },
+  {
+    icon: Newspaper,
+    title: "In the Media",
+    description: "Press coverage from YourStory, Upaya and more — see what the world says about GIREJ.",
+    to: "/media",
+    color: "bg-earth-green/10 text-earth-green border-earth-green/20",
+    iconColor: "text-earth-green",
+  },
+  {
+    icon: HelpCircle,
+    title: "FAQ",
+    description: "Common questions about pricing, minimum orders, delivery, and certifications.",
+    to: "/faq",
+    color: "bg-trust-blue/10 text-trust-blue border-trust-blue/20",
+    iconColor: "text-trust-blue",
+  },
+  {
+    icon: PhoneCall,
+    title: "Contact Us",
+    description: "Ready to place a bulk order? Get a custom quote within 24 hours.",
+    to: "/contact",
+    color: "bg-golden-accent/10 text-farmer-brown border-golden-accent/20",
+    iconColor: "text-farmer-brown",
+  },
+];
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background overflow-x-hidden">
-      {/* Skip Navigation Link for Accessibility */}
-      <a 
-        href="#main-content" 
-        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-earth-green text-white px-4 py-2 rounded-md z-[100] font-medium transition-all duration-200"
-        aria-label="Skip to main content"
-      >
-        Skip to main content
-      </a>
-      <Navigation />
-      <main id="main-content">
-        <HeroSection />
-        <AboutSection />
-        <ProductsSection />
-        <SupplyChainSection />
-        <BSupplySection />
-        <ImpactSection />
-        <MediaSection />
-        <FAQSection />
-        <ContactSection />
-        <SupportedBySection />
-      </main>
-      
-      {/* Footer */}
-      <footer className="bg-farmer-brown text-white py-8 sm:py-10 lg:py-12 safe-area-bottom">
+    <>
+      <HeroSection />
+
+      {/* Quick Navigation Teasers */}
+      <section className="py-12 sm:py-16 lg:py-20 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-            <div className="sm:col-span-2 lg:col-span-1">
-              <h3 className="text-xl sm:text-2xl font-bold text-golden-accent mb-3 sm:mb-4">GIREJ</h3>
-              <p className="text-white/80 mb-3 sm:mb-4 text-sm sm:text-base">
-                India's first A2 dairy social enterprise, committed to ethical sourcing and farmer welfare.
-              </p>
-              <div className="text-xs sm:text-sm text-white/60">
-                © 2024 GIREJ. All rights reserved.
-              </div>
-            </div>
-            <div>
-              <h4 className="text-base sm:text-lg font-semibold mb-3 sm:mb-4">Quick Links</h4>
-              <div className="space-y-2 text-white/80 text-sm sm:text-base">
-                <div><a href="#about" className="hover:text-golden-accent transition-colors min-h-[44px] flex items-center">About Us</a></div>
-                <div><a href="#impact" className="hover:text-golden-accent transition-colors min-h-[44px] flex items-center">Our Impact</a></div>
-                <div><a href="#products" className="hover:text-golden-accent transition-colors min-h-[44px] flex items-center">Products</a></div>
-                <div><a href="#faq" className="hover:text-golden-accent transition-colors min-h-[44px] flex items-center">FAQ</a></div>
-                <div><a href="#contact" className="hover:text-golden-accent transition-colors min-h-[44px] flex items-center">Contact</a></div>
-              </div>
-            </div>
-            <div>
-              <h4 className="text-base sm:text-lg font-semibold mb-3 sm:mb-4">Contact</h4>
-              <div className="space-y-2 text-white/80 text-sm sm:text-base">
-                <div className="break-words">krishi.naturals@gmail.com</div>
-                <div>+91 9004850052</div>
-                <div className="break-words">Makarpura GIDC, Vadodara, Gujarat 390010</div>
-              </div>
-            </div>
+          <div className="text-center mb-10 sm:mb-12">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3">
+              Explore <span className="text-earth-green">GIREJ</span>
+            </h2>
+            <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto">
+              Everything you need to know about partnering with India's most trusted A2 ghee supplier.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+            {teasers.map((teaser) => {
+              const Icon = teaser.icon;
+              return (
+                <Link
+                  key={teaser.to}
+                  to={teaser.to}
+                  className={`group block rounded-2xl border p-6 transition-all duration-300 hover:shadow-elevated hover:-translate-y-1 ${teaser.color}`}
+                >
+                  <div className="flex items-start justify-between mb-4">
+                    <div className="w-11 h-11 rounded-xl bg-white/60 flex items-center justify-center shadow-sm">
+                      <Icon className={`w-5 h-5 ${teaser.iconColor}`} />
+                    </div>
+                    <ArrowRight
+                      className={`w-5 h-5 ${teaser.iconColor} opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300`}
+                    />
+                  </div>
+                  <h3 className="text-lg font-semibold text-foreground mb-2">{teaser.title}</h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{teaser.description}</p>
+                </Link>
+              );
+            })}
           </div>
         </div>
-      </footer>
-      <WhatsAppButton />
-      <ScrollToTop />
-    </div>
+      </section>
+    </>
   );
 };
 

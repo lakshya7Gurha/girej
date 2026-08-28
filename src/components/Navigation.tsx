@@ -1,14 +1,27 @@
 import { Button } from "@/components/ui/button";
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
+import { Link, useLocation, useNavigate } from "react-router-dom";
+
+const navItems = [
+  { name: "Home", to: "/" },
+  { name: "About Us", to: "/about" },
+  { name: "Products", to: "/products" },
+  { name: "Bulk Supply", to: "/bulk-supply" },
+  { name: "In Media", to: "/media" },
+  { name: "FAQ", to: "/faq" },
+  { name: "Contact Us", to: "/contact" },
+];
 
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const location = useLocation();
+  const navigate = useNavigate();
 
   useEffect(() => {
     let timeoutId: NodeJS.Timeout;
-    
+
     const handleScroll = () => {
       clearTimeout(timeoutId);
       timeoutId = setTimeout(() => {
@@ -16,67 +29,77 @@ const Navigation = () => {
       }, 10);
     };
 
-    window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => {
-      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener("scroll", handleScroll);
       clearTimeout(timeoutId);
     };
   }, []);
 
-  const navItems = [
-    { name: "Home", href: "#home" },
-    { name: "About Us", href: "#about" },
-    { name: "Products", href: "#products" },
-    { name: "Bulk Supply", href: "#partnership" },
-    { name: "Impact", href: "#impact" },
-    { name: "In Media", href: "#media" },
-    { name: "FAQ", href: "#faq" },
-    { name: "Contact Us", href: "#contact" }
-  ];
+  // Close mobile menu on route change
+  useEffect(() => {
+    setIsOpen(false);
+    // Scroll to top on page navigation
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [location.pathname]);
+
+  const isActive = (to: string) => {
+    if (to === "/") return location.pathname === "/";
+    return location.pathname.startsWith(to);
+  };
 
   return (
-    <nav className={`fixed top-0 w-full transition-all duration-300 z-[60] ${
-      isScrolled 
-        ? 'bg-background/95 backdrop-blur-md border-b border-border shadow-soft' 
-        : 'bg-background/90 backdrop-blur-sm border-b border-border/20 shadow-soft'
-    }`}>
+    <nav
+      className={`fixed top-0 w-full transition-all duration-300 z-[60] ${
+        isScrolled
+          ? "bg-background/95 backdrop-blur-md border-b border-border shadow-soft"
+          : "bg-background/90 backdrop-blur-sm border-b border-border/20 shadow-soft"
+      }`}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16 lg:h-18">
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center">
-            <img 
-              src="/lovable-uploads/261dc2c9-3f90-4de4-955b-daf93b4c18f4.png" 
-              alt="GIREJ - A2 Cow Milk Products, Established 2014" 
-              className="h-10 sm:h-12 lg:h-14 w-auto transition-transform duration-200 hover:scale-105"
-              width="56"
-              height="56"
-              loading="eager"
-              decoding="async"
-            />
+            <Link to="/" aria-label="GIREJ Home">
+              <img
+                src="/lovable-uploads/261dc2c9-3f90-4de4-955b-daf93b4c18f4.png"
+                alt="GIREJ - A2 Cow Milk Products, Established 2014"
+                className="h-10 sm:h-12 lg:h-14 w-auto transition-transform duration-200 hover:scale-105"
+                width="56"
+                height="56"
+                loading="eager"
+                decoding="async"
+              />
+            </Link>
           </div>
 
           {/* Desktop Navigation */}
           <div className="hidden lg:block">
             <div className="ml-10 flex items-baseline space-x-1 xl:space-x-2">
               {navItems.map((item) => (
-                <a
+                <Link
                   key={item.name}
-                  href={item.href}
-                  className="text-foreground hover:text-earth-green px-3 py-2 text-sm xl:text-base font-medium transition-all duration-200 hover:bg-earth-green/5 rounded-lg"
+                  to={item.to}
+                  className={`px-3 py-2 text-sm xl:text-base font-medium transition-all duration-200 rounded-lg ${
+                    isActive(item.to)
+                      ? "text-earth-green bg-earth-green/10 font-semibold"
+                      : "text-foreground hover:text-earth-green hover:bg-earth-green/5"
+                  }`}
+                  aria-current={isActive(item.to) ? "page" : undefined}
                 >
                   {item.name}
-                </a>
+                </Link>
               ))}
             </div>
           </div>
 
           {/* CTA Button */}
           <div className="hidden lg:block">
-            <Button 
-              variant="hero" 
+            <Button
+              variant="hero"
               size="sm"
               className="min-h-[48px] sm:min-h-[52px] px-5 xl:px-6 text-sm xl:text-base font-semibold shadow-soft hover:shadow-elevated transition-all duration-300"
-              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              onClick={() => navigate("/contact")}
               aria-label="Get a quote for A2 cow ghee"
             >
               Get Quote
@@ -91,6 +114,7 @@ const Navigation = () => {
               onClick={() => setIsOpen(!isOpen)}
               className="min-h-[44px] min-w-[44px] p-2 touch-manipulation"
               aria-label={isOpen ? "Close menu" : "Open menu"}
+              aria-expanded={isOpen}
             >
               {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </Button>
@@ -102,24 +126,25 @@ const Navigation = () => {
           <div className="lg:hidden animate-fade-in z-[70] relative">
             <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-background/98 backdrop-blur-md border-t border-border rounded-b-xl shadow-elevated">
               {navItems.map((item) => (
-                <a
+                <Link
                   key={item.name}
-                  href={item.href}
-                  className="text-foreground hover:text-earth-green hover:bg-earth-green/5 block px-4 py-4 text-base font-medium transition-all duration-200 rounded-lg min-h-[48px] touch-manipulation"
-                  onClick={() => setIsOpen(false)}
+                  to={item.to}
+                  className={`block px-4 py-4 text-base font-medium transition-all duration-200 rounded-lg min-h-[48px] touch-manipulation ${
+                    isActive(item.to)
+                      ? "text-earth-green bg-earth-green/10 font-semibold"
+                      : "text-foreground hover:text-earth-green hover:bg-earth-green/5"
+                  }`}
+                  aria-current={isActive(item.to) ? "page" : undefined}
                 >
                   {item.name}
-                </a>
+                </Link>
               ))}
               <div className="pt-4 pb-2">
-                <Button 
-                  variant="hero" 
-                  size="lg" 
+                <Button
+                  variant="hero"
+                  size="lg"
                   className="w-full min-h-[52px] text-base sm:text-lg font-semibold py-3.5 px-6 touch-manipulation shadow-soft"
-                  onClick={() => {
-                    setIsOpen(false);
-                    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
-                  }}
+                  onClick={() => navigate("/contact")}
                   aria-label="Get a quote for A2 cow ghee"
                 >
                   Get Quote
