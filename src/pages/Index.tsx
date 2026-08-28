@@ -1,6 +1,6 @@
 import HeroSection from "@/components/HeroSection";
 import { Link } from "react-router-dom";
-import { ArrowRight, Users, Leaf, Newspaper, PhoneCall, HelpCircle, Truck } from "lucide-react";
+import { ArrowRight, Users, Leaf, Newspaper, PhoneCall, HelpCircle, Truck, ExternalLink } from "lucide-react";
 
 const teasers = [
   {
@@ -95,8 +95,62 @@ const Index = () => {
           </div>
         </div>
       </section>
+
+      {/* A2 Milk Sister Site Banner */}
+      <section className="py-12 sm:py-16 bg-gradient-to-br from-golden-accent/10 via-background to-earth-green/5">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-farmer-brown to-farmer-brown/80 shadow-2xl">
+            {/* Decorative circles */}
+            <div className="absolute -top-16 -right-16 w-64 h-64 rounded-full bg-golden-accent/20 blur-3xl pointer-events-none" />
+            <div className="absolute -bottom-10 -left-10 w-48 h-48 rounded-full bg-earth-green/20 blur-2xl pointer-events-none" />
+
+            <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-8 p-8 sm:p-10 lg:p-14">
+              {/* Left content */}
+              <div className="flex flex-col sm:flex-row items-center sm:items-start lg:items-center gap-5 text-center sm:text-left">
+                {/* Milk icon */}
+                <div className="flex-shrink-0 w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-white/15 border border-white/25 flex items-center justify-center shadow-xl backdrop-blur-sm">
+                  <span className="text-4xl sm:text-5xl" role="img" aria-label="A2 Milk">🥛</span>
+                </div>
+
+                <div>
+                  <div className="inline-flex items-center gap-2 mb-2">
+                    <span className="w-2 h-2 rounded-full bg-golden-accent animate-pulse" />
+                    <span className="text-golden-accent text-xs sm:text-sm font-semibold uppercase tracking-widest">
+                      Sister Brand
+                    </span>
+                  </div>
+                  <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-2 leading-tight">
+                    GIREJ A2 Milk
+                  </h2>
+                  <p className="text-white/75 text-sm sm:text-base lg:text-lg max-w-lg leading-relaxed">
+                    Fresh, pure A2 milk from our network of 5,000+ Gir cow farmers — now available for home delivery. Same trust, same farmers, same purity.
+                  </p>
+                  <p className="mt-2 text-golden-accent/90 text-sm font-medium">
+                    a2.girej.com
+                  </p>
+                </div>
+              </div>
+
+              {/* CTA */}
+              <div className="flex-shrink-0">
+                <a
+                  href="https://a2.girej.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-3 bg-golden-accent hover:bg-golden-accent/90 text-farmer-brown font-bold text-base sm:text-lg px-7 sm:px-9 py-4 sm:py-5 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-0.5 min-h-[56px] touch-manipulation whitespace-nowrap"
+                  aria-label="Visit GIREJ A2 Milk website"
+                >
+                  Visit A2 Milk
+                  <ExternalLink className="w-5 h-5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-300" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 };
 
 export default Index;
+

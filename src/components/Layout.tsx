@@ -45,6 +45,16 @@ const Footer = () => (
                 Contact
               </Link>
             </div>
+            <div>
+              <a
+                href="https://a2.girej.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-golden-accent transition-colors min-h-[44px] flex items-center gap-1.5 text-golden-accent/90 font-medium"
+              >
+                🥛 A2 Milk ↗
+              </a>
+            </div>
           </div>
         </div>
         <div>

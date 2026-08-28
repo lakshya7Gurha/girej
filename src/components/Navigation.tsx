@@ -93,6 +93,20 @@ const Navigation = () => {
             </div>
           </div>
 
+          {/* A2 Milk Sister Site */}
+          <div className="hidden lg:block">
+            <a
+              href="https://a2.girej.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-sm font-semibold rounded-full bg-golden-accent/20 text-farmer-brown border border-golden-accent/40 hover:bg-golden-accent/35 hover:border-golden-accent/70 transition-all duration-200 shadow-sm"
+              aria-label="Visit A2 Milk by GIREJ"
+            >
+              <span className="w-2 h-2 rounded-full bg-golden-accent animate-pulse inline-block" />
+              A2 Milk ↗
+            </a>
+          </div>
+
           {/* CTA Button */}
           <div className="hidden lg:block">
             <Button
@@ -139,6 +153,18 @@ const Navigation = () => {
                   {item.name}
                 </Link>
               ))}
+              <a
+                href="https://a2.girej.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 px-4 py-4 text-base font-semibold text-farmer-brown bg-golden-accent/15 border border-golden-accent/30 rounded-xl min-h-[48px] touch-manipulation hover:bg-golden-accent/25 transition-all duration-200"
+                onClick={() => setIsOpen(false)}
+                aria-label="Visit A2 Milk by GIREJ"
+              >
+                <span className="w-2.5 h-2.5 rounded-full bg-golden-accent animate-pulse" />
+                🥛 A2 Milk — a2.girej.com
+                <span className="ml-auto text-farmer-brown/60 text-sm">↗</span>
+              </a>
               <div className="pt-4 pb-2">
                 <Button
                   variant="hero"
