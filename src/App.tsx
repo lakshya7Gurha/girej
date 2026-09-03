@@ -11,6 +11,7 @@ import BulkSupply from "./pages/BulkSupply";
 import Contact from "./pages/Contact";
 import Media from "./pages/Media";
 import FAQ from "./pages/FAQ";
+import Sitemap from "./pages/Sitemap";
 import NotFound from "./pages/NotFound";
 import ErrorBoundary from "@/components/ErrorBoundary";
 
@@ -32,6 +33,7 @@ const App = () => (
               <Route path="/contact" element={<Contact />} />
               <Route path="/media" element={<Media />} />
               <Route path="/faq" element={<FAQ />} />
+              <Route path="/sitemap" element={<Sitemap />} />
               <Route path="*" element={<NotFound />} />
             </Route>
           </Routes>

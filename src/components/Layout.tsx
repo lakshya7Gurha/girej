@@ -46,6 +46,11 @@ const Footer = () => (
               </Link>
             </div>
             <div>
+              <Link to="/sitemap" className="hover:text-golden-accent transition-colors min-h-[44px] flex items-center">
+                Sitemap
+              </Link>
+            </div>
+            <div>
               <a
                 href="https://a2.girej.com/"
                 target="_blank"
